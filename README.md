@@ -38,6 +38,8 @@ SourceSense addresses this gap by presenting claims as multi-dimensional analyti
 ---
 
 ## Project Structure
+
+```
 SourceSense/
 │
 ├── app.py              # Streamlit UI and layout
@@ -50,9 +52,7 @@ SourceSense/
 │
 ├── assets/             # Static assets
 └── screenshots/        # UI screenshots for documentation
----
-
-## Installation
+```
 
 **1. Clone the repository**
 ```bash
